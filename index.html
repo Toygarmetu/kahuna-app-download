@@ -169,7 +169,7 @@
     <main>
       <div class="hero">
         <h1>Kahuna uygulamasının test sürümü</h1>
-        <p>Yeni Co-Manager arayüzünü telefonda denemek için hazırlandı. Uygulama test sunucusuna (QA) bağlı, giriş için QA hesabını kullan.</p>
+        <p>3.2.2 sürümündeki yenilikleri, başta PostHog entegrasyonunu, telefonda denemek için hazırlandı. Uygulama test sunucusuna (QA) bağlı, giriş için QA hesabını kullan.</p>
       </div>
 
       <div class="platforms">
@@ -240,16 +240,17 @@
       </section>
 
       <section class="block">
-        <h3>Bu sürümde neler var</h3>
+        <h3>3.2.2'de neler var</h3>
         <div class="features">
-          <div class="feature"><b>iOS 27 desteği</b><span>iOS 27'li iPhone'larda açılışta kapanma sorunu giderildi.</span></div>
-          <div class="feature"><b>Giriş ve 2FA</b><span>Kod girerken ve alanlar arasında geçerken ekran artık zıplamıyor.</span></div>
-          <div class="feature"><b>Paydaşları bütün şarkılara uygula</b><span>Bir şarkının paydaşlarını tek dokunuşla ISRC'li diğer şarkılara aktar.</span></div>
-          <div class="feature"><b>Pay kontrolleri</b><span>Toplam pay %100'ü geçemiyor; daveti kabul etmiş paydaş değiştirilemiyor.</span></div>
-          <div class="feature"><b>Profil fotoğrafı ve label logosu</b><span>Hesap sayfasından fotoğraf ve label logosu yüklenebiliyor.</span></div>
-          <div class="feature"><b>Kapakta mağaza logosu uyarısı</b><span>Kapağa Spotify, Apple Music gibi logolar eklenmemesi için uyarı.</span></div>
+          <div class="feature"><b>PostHog entegrasyonu</b><span>Mobil uygulama artık web ile aynı PostHog projesine, aynı olay isimleriyle veri gönderiyor.</span></div>
+          <div class="feature"><b>Ekran takibi</b><span>Hangi ekranın açıldığı, bir önceki ekran ve ekranda geçirilen süre kaydediliyor; arka planda geçen süre sayılmıyor.</span></div>
+          <div class="feature"><b>Ölçülen akışlar</b><span>Co-Manager, Overview, yeni yayın akışı (adımlar, her adımın süresi, hatalar, yükleme, gönderme), Insights, Royalties ve profil menüsü.</span></div>
+          <div class="feature"><b>Oturum kaydı</b><span>Ekran kayıtlarında yazı alanları, tutarlar, banka bilgileri, ödeme ekranları, sohbet mesajları ve ekli görseller gizli.</span></div>
+          <div class="feature"><b>Hata takibi</b><span>Uygulamada yakalanmayan hatalar otomatik olarak PostHog'a düşüyor.</span></div>
+          <div class="feature"><b>Kullanıcı eşleştirme</b><span>Giriş, 2FA ve açılışta kullanıcı tanınıyor, çıkışta sıfırlanıyor; admin “Hesap değiştir” ile kendi kullanıcısında kalıyor.</span></div>
+          <div class="feature"><b>Giriş ve 2FA düzeltmesi</b><span>Kod girerken ve alanlar arasında geçerken ekran artık zıplamıyor.</span></div>
+          <div class="feature"><b>Kapakta mağaza logosu uyarısı</b><span>Kapağa Spotify, Apple Music gibi platform logoları eklenmemesi için uyarı.</span></div>
           <div class="feature"><b>Gönderilmeyecek platformlar</b><span>Platform seçimindeki başlık netleşti, neyin hariç tutulduğu daha açık.</span></div>
-          <div class="feature"><b>Kullanım analitiği</b><span>Ekranlar ve önemli butonlar ölçülüyor; ekran kayıtlarında yazılar, tutarlar, banka bilgileri ve mesajlar gizli.</span></div>
         </div>
       </section>
 
@@ -259,7 +260,7 @@
           <b>Önceki test sürümü kuruluysa bu sürüm onun üstüne kurulur.</b> Kaldırmana gerek yok, giriş bilgilerin de kalır.
           <ul>
             <li>Uygulama test sunucusuna (QA) bağlı, giriş için QA hesabını kullan</li>
-            <li>QA'daki kullanımın analitikte test kullanıcısı olarak görünür, gerçek verilere karışmaz</li>
+            <li>QA'daki kullanımın PostHog'da <code>artist-qa-…</code> kullanıcısı olarak görünür, gerçek kullanıcılara karışmaz</li>
             <li>Bir sorun görürsen ekran görüntüsüyle birlikte ekibe ilet</li>
           </ul>
         </div>
